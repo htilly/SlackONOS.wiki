@@ -44,17 +44,21 @@ Type
 
 Almost there...  some simple configuration first.
 
+### config.json
+
 Edit config.json with your favorit text editor.
 
-`
-    "adminChannel" : "_ADMIN-SLACK-CHANNEL_",
 
-    "standardChannel" : "_SLACK-CHANNEL_",
+Replace: 
 
-    "sonos" : "_IPADDRESS-TO-SONOS_",
+`_ADMIN-SLACK-CHANNEL_ with the #slack channel you want the bot to respond to admin commands.`
 
-    "token" : "_SLACK-TOKEN-FOR-BOT_"
-`
+`_SLACK-CHANNEL_ with the #slack channel you want the bot to be a DJ in =)`
+
+`_IPADDRESS-TO-SONOS_ with the (static) IP of you sonos player / controller.`
+
+`_SLACK-TOKEN-FOR-BOT_ with the token you got for the bot in "Slack.`
+
 
 
 And last thing...  start the bot!
