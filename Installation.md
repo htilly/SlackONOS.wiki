@@ -46,22 +46,31 @@ Almost there...  some simple configuration first.
 
 ### config.json
 
+Copy the example config to your own config file.
+
+`cp config.json.example config.json`
+
 Edit config.json with your favorit text editor.
 
 
-Replace: 
 
-`_ADMIN-SLACK-CHANNEL_ with the #slack channel you want the bot to respond to admin commands.`
+Replace:
 
-`_SLACK-CHANNEL_ with the #slack channel you want the bot to be a DJ in =)`
+`"music-admin"` - with the #slack channel you want the bot to respond to admin commands.`
 
-`_IPADDRESS-TO-SONOS_ with the (static) IP of you sonos player / controller.`
+`"music"` - with the #slack channel you want the bot to be a DJ in =)`
 
-`_SLACK-TOKEN-FOR-BOT_ with the token you got for the bot in "Slack.`
+`"IP_TO_SONOS"` -  with the (static) IP of you sonos player / controller.`
+
+`"SLACK:TOKEN"` - with the token you got for the bot in "Slack.`
+
+`"US"` - with the country that you use Spotify.
+
+`75` - with the maximum volume you can set the Sonos to via "setvolume" in #Slack
 
 
 
-And last thing...  start the bot!
+## And last thing...  start the bot!
 
 `node index.js`
 
