@@ -22,6 +22,8 @@ Hit "Save Integration" and you are done in #Slack.
 
 Optional you can give the bot some nice namne, icon etc.
 
+For an icon, have a look in zenmusic/doc/images/ZenMusic.png
+
 ## Node.js - Zenmusic!
 
 This guide assume you have git, node.js and NPM installed, and running linux =)
@@ -90,7 +92,7 @@ If you for any reason get the following 500 error in the logs:
 
 `Error: HTTP response code 500 for "urn:schemas-upnp-org:service:AVTransport:1#AddURIToQueue"`
 
-Please try the change the following code in index.js. You need to change this in three places.
+Please try to change the following code in index.js. You need to change this in three places.
 
 Don´t know what this is happening, but it has been confirmed on at least two systems :/
 
