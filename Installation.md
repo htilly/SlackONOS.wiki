@@ -82,3 +82,22 @@ Welcome to Slack. You are @zenmusicbot of Schibsted Media Group
 You are in: #music
 As well as: music-admin
 `
+
+
+##Known Issues:
+
+If you for any reason get the following 500 error in the logs:
+
+`Error: HTTP response code 500 for "urn:schemas-upnp-org:service:AVTransport:1#AddURIToQueue"`
+
+Please try the change the following code in index.js. You need to change this in three places.
+
+Don´t know what this is happening, but it has been confirmed on at least two systems :/
+
+
+
+`     // Old version..  New is supposed to fix 500 problem...`
+
+`     // sonos.addSpotifyQueue(spid, function (err, res) {`
+
+`sonos.addSpotify(spid, function (err, res) {`
